@@ -1,0 +1,20 @@
+
+body{
+    font-weight:bold;
+    color:white;
+}
+.text{
+    font-size:large;
+    color:white;
+    margin:10px 40px;
+}
+
+.heading{
+        margin:10px 40px;
+    font-size: xx-large;
+    color:#6E260E
+}
+/* .background{
+        background-color: #6E260E;
+
+} */

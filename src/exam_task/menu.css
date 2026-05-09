@@ -1,0 +1,89 @@
+.navbar {
+
+background: linear-gradient(to right, #c99846, #554023);
+border-radius:50px;
+margin-top:15px;
+position:sticky;
+}
+
+.nav-container {
+  max-width: 1100px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+padding:10px 0px;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-name {
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  font-size: 30px;
+ 
+}
+
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 10px;
+  border-radius: 10px;
+}
+
+.nav-links a:hover {
+  background: rgba(245, 158, 11, 0.12);
+  transform: translateY(-1px);
+}
+
+
+
+.theme-toggle {
+  border: 1px solid rgba(15, 23, 42, 0.12);
+background-color:rgb(255, 174, 0);  font-weight: 700;
+border-radius:10px;
+  padding: 10px 14px;
+
+  box-shadow: 0 8px 18px rgba(2, 6, 23, 0.06);
+}
+
+.theme-toggle:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 30px rgba(2, 6, 23, 0.12);
+}
+
+.theme-toggle:active {
+  transform: translateY(0px);
+  box-shadow: 0 8px 18px rgba(2, 6, 23, 0.08);
+}
+
+@media (max-width: 720px) {
+  .nav-container {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
+
+a{
+   color:white;
+   font-weight: bold;
+}
